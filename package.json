@@ -1,8 +1,8 @@
 {
   "name": "resync-sdk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Resync client SDK: offline-first local writes, outbox, held-write tracking and rebase.",
-  "license": "GPL-3.0-only",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/prisect/resync-js.git"

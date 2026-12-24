@@ -96,3 +96,7 @@ Wake-ups are debounced, so one pull runs per burst. Set `wakeupDebounceMs` to ch
 `retryRejected(opId)` starts a new attempt with a new op id and the latest `base_seq`. Network retries of an outbox operation reuse the saved op id, so the server deduplicates them by `(project, client, op)`.
 
 A pending held write stays visible in local reads until the server sends its decision. After a rejection, the SDK removes the local overlay and moves the operation to the error inbox.
+
+## License
+
+MIT
