@@ -1,0 +1,37 @@
+{
+  "name": "resync-js",
+  "version": "0.1.1",
+  "description": "Resync client SDK: offline-first local writes, outbox, held-write tracking and rebase.",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prisect/resync-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/prisect/resync-js/issues"
+  },
+  "homepage": "https://github.com/prisect/resync-js",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
