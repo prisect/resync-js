@@ -1,6 +1,6 @@
 {
-  "name": "resync-js",
-  "version": "1.0.7",
+  "name": "resync-sdk",
+  "version": "0.1.1",
   "description": "Resync client SDK: offline-first local writes, outbox, held-write tracking and rebase.",
   "license": "GPL-3.0-only",
   "repository": {

@@ -1,4 +1,4 @@
-name: Publish resync-js
+name: Publish resync-sdk
 
 on:
   release:

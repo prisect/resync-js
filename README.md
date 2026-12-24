@@ -1,17 +1,17 @@
-# resync-js
+# resync-sdk
 
 Client SDK for Resync. It stores local writes and their outbox operations together, pushes the outbox with backoff, pulls changes with a cursor, and replays pending operations on top.
 
 ## Install
 
 ```bash
-npm install resync-js
+npm install resync-sdk
 ```
 
 ## Quick start
 
 ```ts
-import { ResyncClient } from 'resync-js';
+import { ResyncClient } from 'resync-sdk';
 
 const resync = new ResyncClient({
   projectId: 'your-project-id',
