@@ -41,10 +41,10 @@ jobs:
 
       - name: Publish with NPM_TOKEN
         if: ${{ env.NPM_TOKEN != '' }}
-        run: npm publish --provenance
+        run: npm publish --provenance --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Publish with trusted publishing
         if: ${{ env.NPM_TOKEN == '' }}
-        run: npm publish --provenance
+        run: npm publish --provenance --access public
